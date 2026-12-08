@@ -3,7 +3,7 @@
 **Proyecto M2 · Microeconomía II · Universidad Nacional de Colombia · 2026-II**  
 Avance de investigación | Corte de datos: 7 de diciembre de 2026 | Periodo propuesto: 2020–2026 (parcial)
 
-> **Estado:** exploración de viabilidad y diseño metodológico. No corresponde a la entrega final ni a un contraste causal del teorema.
+> 
 
 ## 1. Pregunta de investigación
 
