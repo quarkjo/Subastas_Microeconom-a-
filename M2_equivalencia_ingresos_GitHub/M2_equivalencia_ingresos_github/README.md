@@ -7,13 +7,9 @@ Avance de investigación | Corte de datos: 7 de diciembre de 2026 | Periodo prop
 
 ## 1. Pregunta de investigación
 
-¿Existen diferencias en el valor de adjudicación relativo al precio base entre las subastas y la venta por sobre cerrado de bienes estatales en Colombia, según los procesos publicados en SECOP II entre 2020 y 2026, considerando el tipo de bien, su valor base y la competencia registrada?
+¿?
 
-La predicción de referencia es la equivalencia del ingreso esperado en formatos ideales bajo valores privados independientes, simetría, neutralidad al riesgo y condiciones equivalentes de asignación y pago del tipo inferior. Las reglas colombianas no reproducen necesariamente estos mecanismos ideales. La aversión al riesgo y la información interdependiente pueden alterar la predicción bajo supuestos adicionales.
 
-![Simulación de equivalencia de ingresos](figuras/equivalencia_teorica.png)
-
-*Figura 1. Predicción teórica y simulaciones de primer y segundo precio. Valores privados uniformes entre 0 y 100; sin reserva. No son observaciones del SECOP II.*
 
 ## 2. Datos y resultados preliminares
 
