@@ -1,0 +1,201 @@
+
+=== 05_verificar_M2.py ===
+RESULTADOS:
+modalidad_de_contratacion
+Enajenación de bienes con sobre cerrado    621
+Enajenación de bienes con subasta          809
+
+PROCESOS CON PRECIOS POSITIVOS:
+modalidad_de_contratacion
+Enajenación de bienes con sobre cerrado    150
+Enajenación de bienes con subasta          223
+
+CATEGORIAS Y ESTADOS (30 combinaciones principales):
+modalidad_de_contratacion                codigo_principal_de_categoria  estado_resumen
+Enajenación de bienes con subasta        V1.11191600                    Adjudicado        43
+                                         V1.11141600                    Adjudicado        20
+                                         V1.80141705                    Adjudicado        20
+Enajenación de bienes con sobre cerrado  V1.11191600                    Adjudicado        18
+                                         V1.80141600                    Adjudicado        17
+Enajenación de bienes con subasta        V1.11191602                    Adjudicado        10
+                                         V1.11191606                    Adjudicado         9
+Enajenación de bienes con sobre cerrado  V1.80141700                    Adjudicado         8
+Enajenación de bienes con subasta        V1.80131600                    Adjudicado         8
+Enajenación de bienes con sobre cerrado  V1.76122305                    Adjudicado         7
+Enajenación de bienes con subasta        V1.11191607                    Adjudicado         7
+Enajenación de bienes con sobre cerrado  V1.76121501                    Adjudicado         7
+                                         V1.80131600                    Adjudicado         5
+Enajenación de bienes con subasta        V1.25101500                    Adjudicado         5
+Enajenación de bienes con sobre cerrado  V1.11141600                    Adjudicado         5
+                                         V1.10101500                    Adjudicado         5
+Enajenación de bienes con subasta        V1.80161703                    Adjudicado         5
+                                         V1.95101500                    Adjudicado         5
+Enajenación de bienes con sobre cerrado  V1.25101503                    Adjudicado         4
+                                         V1.25101500                    Adjudicado         4
+Enajenación de bienes con subasta        V1.80141701                    Adjudicado         4
+                                         V1.80131602                    Adjudicado         4
+                                         V1.95101800                    Adjudicado         4
+Enajenación de bienes con sobre cerrado  V1.11191602                    Adjudicado         4
+                                         V1.80131602                    Adjudicado         3
+Enajenación de bienes con subasta        V1.11191610                    Adjudicado         3
+                                         V1.11191603                    Adjudicado         3
+                                         V1.25101703                    Adjudicado         3
+Enajenación de bienes con sobre cerrado  V1.11191606                    Adjudicado         3
+                                         V1.95101500                    Adjudicado         3
+
+BASE DESCARGADA: 1430
+PROCESOS ADJUDICADOS CON PRECIOS POSITIVOS: 350
+IDs de proceso repetidos: 0
+
+ESTADISTICAS PRELIMINARES:
+                                         count     mean        std   min    25%     50%    75%         max
+modalidad_de_contratacion                                                                                 
+Enajenación de bienes con sobre cerrado  138.0  9542.83  110594.76  0.34  100.0  100.82  112.2  1299321.15
+Enajenación de bienes con subasta        212.0   442.07    4645.70  0.00  100.0  100.22  113.6    67739.66
+
+RESULTADOS PARA CHATARRA:
+                                         count    mean     std    min     25%     50%     75%      max
+modalidad_de_contratacion                                                                             
+Enajenación de bienes con sobre cerrado   18.0  202.29  308.05  100.0  100.00  100.15  103.62  1287.21
+Enajenación de bienes con subasta         43.0  156.92  238.72    0.0   85.25  102.61  130.85  1461.09
+
+Salida: ./resultados/reproduccion_2026_12_07
+
+=== 06_diagnostico_M2.py ===
+ESTADISTICAS GENERALES:
+                                         count     mean        std   min    25%     50%    75%         max
+modalidad_de_contratacion                                                                                 
+Enajenación de bienes con sobre cerrado  138.0  9542.83  110594.76  0.34  100.0  100.82  112.2  1299321.15
+Enajenación de bienes con subasta        212.0   442.07    4645.70  0.00  100.0  100.22  113.6    67739.66
+
+MODALIDAD: Enajenación de bienes con sobre cerrado
+
+CINCO VALORES MAS ALTOS:
+ id_del_proceso                                                                                                                                                                     nombre_del_procedimiento  precio_base  valor_total_adjudicacion  recaudo_relativo
+CO1.REQ.3548170 DESTRUCCIÓN; DESINTEGRACIÓN Y CHATARRIZACIÓN DE LOS VEHÍCULOS AUTOMOTORES EN ESTADO DE INUTILIZACIÓN; INSERVIBLE U OBSOLETO; PERTENECIENTES AL ICBF REGIONAL CALDAS (Presentación de oferta)          383                   4976400      1.299321e+06
+CO1.REQ.5158229                           SERVICIO DE DESTRUCCIÓN Y BAJA DEFINITIVA DEL MATERIAL DE INTENDENCIA CAMPAÑA; ACERADOS Y ACTIVOS FIJOS DEL BASPC21 PARA LA VIGENCIA 2023 (Presentación de oferta)       388437                   5000000      1.287210e+03
+CO1.REQ.2153326                                                                      ENAJENACIÓN DE BIENES DADOS DE BAJA MEDIANTE LA RESOLUCIÓN NO. 328 DEL 17 DE NOVIEMBRE DE 2020 (Presentación de oferta)      1680000                  13225320      7.872214e+02
+ CO1.REQ.990534                                                                                                              DESINTEGRACIÓN EQUIPO AUTOMOTOR DE LA POLICÍA NACIONAL (Presentación de oferta)           50                       363      7.260000e+02
+CO1.REQ.1012404                                                                                                                             ENAJENACIÓN DE BIENES CON SOBRE CERRADO (Presentación de oferta)     11315520                  77200000      6.822488e+02
+
+CINCO VALORES MAS BAJOS:
+  id_del_proceso                                   nombre_del_procedimiento  precio_base  valor_total_adjudicacion  recaudo_relativo
+CO1.REQ.10772032 ENAJENACIÓN DE AGUARDIENTE NARIÑO (Presentación de oferta)  26973033084                  91124352          0.337835
+ CO1.REQ.8782369           ENAJENACIÓN AGUARDIENTE (Presentación de oferta)  13594249440                 125872680          0.925926
+CO1.REQ.10416512 ENAJENACIÓN DE AGUARDIENTE NARIÑO (Presentación de oferta)  19746907200                 197475000          1.000030
+ CO1.REQ.7217190           ENAJENACIÓN AGUARDIENTE (Presentación de oferta)  80151956760                 865064638          1.079281
+ CO1.REQ.9348639           ENAJENACIÓN AGUARDIENTE (Presentación de oferta)  24152517144                 294542892          1.219512
+
+MODALIDAD: Enajenación de bienes con subasta
+
+CINCO VALORES MAS ALTOS:
+ id_del_proceso                                                                                                                                nombre_del_procedimiento  precio_base  valor_total_adjudicacion  recaudo_relativo
+CO1.REQ.1029235                                                                  ENAJENACIÓN PLANTA Y EQUIPO INSERVIBLE; EN DESUSO Y CHATARRA  (Presentación de oferta)        36906                  25000000      67739.662927
+CO1.REQ.2429666                                                          ENAJENACIÓN DIRECTA A TRAVÉS DE SUBASTA PÚBLICA ELECTRÓNICA DE BIENES (Presentación de oferta)      2942600                  42994000       1461.088833
+ CO1.REQ.997456                                                                                                                 CHATARRIZACION (Presentación de oferta)      2369850                  15799000        666.666667
+CO1.REQ.4542597 VENTA EN SUBASTA PÚBLICA DE DIECISÉIS (16) VEHÍCULOS; QUE HACEN PARTE DEL PARQUE AUTOMOTOR PROPIEDAD DEL DEPARTAMENTO DE SUCRE (Presentación de oferta)     21500000                 126000000        586.046512
+CO1.REQ.7071042  ENAJENACIÓN DE LOS BIENES DADOS DE BAJA POR SU ESTADO DE INSERVIBLE U OBSOLETO PERTENECIENTES A LA DIRECCIÓN GENERAL MARÍTIMA (Presentación de oferta)      2147000                  11729500        546.320447
+
+CINCO VALORES MAS BAJOS:
+ id_del_proceso                                                                                                                                                                                 nombre_del_procedimiento  precio_base  valor_total_adjudicacion  recaudo_relativo
+CO1.REQ.4854834  Venta por peso de chatarra (material ferroso y de cualquier tipo de metal) que resulte del proceso de chatarrización de las mercancías que para tal efecto le sean entregadas por la DIAN; garantizando   6440000000                      1764          0.000027
+CO1.REQ.9110657 LA ENAJENACION PARA LA CHATARRIZACION; DESNATURALIZACIÓN Y DESINTEGRACION FISICA DE LOS VEHICULOS AUTOMOTORES DECLARADOS EN ABANDONO POR LA SECRETARIA DE MOVILIDAD DEL MUNICIPIO DE VILLAVICENCIO (Pres    129429888                       760          0.000587
+CO1.REQ.8921695 PROCESO DE DESINTEGRACIÓN Y/O DESNATURALIZACIÓN DE LOS VEHICULOS AUTOMOTORES DECLARADOS EN ABANDONO; CONFORME A LO ESTABLECIDO EN LA LEY 1730 DE 2014 Y QUE SE ENCUENTRAN INMOVILIZADOS EN EL PARQUEADER     74999800                       590          0.000787
+CO1.REQ.5112201            PROCESO DE DESINTEGRACIÓN Y DESNATURALZACIÓN DEL PARQUE AUTOMOTOR DEL MUNICIPIO DE MANIZALES DECLARADO EN ABANDONO; CONFORME A LO ESTABLECIDO EN LA LEY 1730 DE 2014 (Presentación de oferta)     53222130                      1880          0.003532
+CO1.REQ.5086616                                                                                                                                      Enajenación de Bienes por medio de Subasta (Presentación de oferta)      1340250                       734          0.054766
+
+NUMERO DE PROVEEDORES:
+                                         count  mean   std  min  25%  50%  75%   max
+modalidad_de_contratacion                                                           
+Enajenación de bienes con sobre cerrado  138.0  3.07  3.03  0.0  1.0  2.0  4.0  14.0
+Enajenación de bienes con subasta        212.0  2.21  1.75  0.0  1.0  2.0  3.0  12.0
+
+PERIODO DISPONIBLE:
+Inicio: 2017-10-31 10:31:07.432000 
+Final: 2026-11-10 07:43:16.720000
+
+ANALISIS DE SENSIBILIDAD (NO limpieza definitiva):
+
+INTERVALO: 50% - 500%
+                                         count    mean  median    std
+modalidad_de_contratacion                                            
+Enajenación de bienes con sobre cerrado    102  123.22  101.90  59.60
+Enajenación de bienes con subasta          178  125.44  101.59  60.56
+
+INTERVALO: 80% - 300%
+                                         count    mean  median    std
+modalidad_de_contratacion                                            
+Enajenación de bienes con sobre cerrado     99  114.75  101.85  32.45
+Enajenación de bienes con subasta          168  119.54  101.59  39.60
+
+INTERVALO: 100% - 200%
+                                         count    mean  median    std
+modalidad_de_contratacion                                            
+Enajenación de bienes con sobre cerrado     90  110.21  101.86  17.82
+Enajenación de bienes con subasta          151  111.23  101.36  20.45
+
+CATEGORIAS COMUNES:
+modalidad_de_contratacion      Enajenación de bienes con sobre cerrado  Enajenación de bienes con subasta  Total
+codigo_principal_de_categoria                                                                                   
+V1.11191600                                                         18                                 43     61
+V1.11141600                                                          5                                 20     25
+V1.80141705                                                          2                                 20     22
+V1.80141600                                                         17                                  1     18
+V1.11191602                                                          4                                 10     14
+V1.80131600                                                          5                                  8     13
+V1.11191606                                                          3                                  9     12
+V1.76121501                                                          7                                  3     10
+V1.80141700                                                          8                                  2     10
+V1.25101500                                                          4                                  5      9
+V1.76122305                                                          7                                  2      9
+V1.11191607                                                          1                                  7      8
+V1.95101500                                                          3                                  5      8
+V1.80131602                                                          3                                  4      7
+V1.80161703                                                          2                                  5      7
+V1.11191603                                                          3                                  3      6
+V1.25101503                                                          4                                  2      6
+V1.11191610                                                          2                                  3      5
+V1.95101800                                                          1                                  4      5
+V1.22101500                                                          2                                  1      3
+V1.25101600                                                          1                                  2      3
+V1.25101700                                                          1                                  2      3
+V1.95101600                                                          2                                  1      3
+V1.76121601                                                          1                                  1      2
+V1.27141000                                                          1                                  1      2
+V1.76121500                                                          1                                  1      2
+
+Archivo de revision de chatarra creado: 61
+
+PERIODO PROPUESTO 2020–2026 (exploratorio):
+modalidad_de_contratacion
+Enajenación de bienes con sobre cerrado    128
+Enajenación de bienes con subasta          198
+
+Proveedores registrados:
+proveedores_unicos_con                   0   1   2   3   4   5   6   7   8   9   10  11  12  14
+modalidad_de_contratacion                                                                      
+Enajenación de bienes con sobre cerrado   8  47  21  15   7   6   5   3   2   7   1   4   1   1
+Enajenación de bienes con subasta         7  84  46  26  18   8   2   2   2   2   0   0   1   0
+
+=== 07_simulacion_teorica.py ===
+ postores  teoria  primer_precio  segundo_precio
+        2  33.333         33.226          33.216
+        3  50.000         50.002          49.913
+        4  60.000         59.984          60.019
+        5  66.667         66.687          66.680
+        6  71.429         71.398          71.410
+        7  75.000         74.993          75.011
+        8  77.778         77.725          77.709
+        9  80.000         80.004          80.019
+       10  81.818         81.784          81.818
+       11  83.333         83.340          83.353
+       12  84.615         84.609          84.630
+
+=== 08_resumen.py ===
+Verificación histórica correcta: 1430 registros, 350 adjudicados, 61 categoría principal.
+Periodo propuesto: 326 | categorías comunes: 255
+  muestra                               modalidad   n    media  mediana
+Histórica Enajenación de bienes con sobre cerrado 138  9542.83   100.82
+Histórica       Enajenación de bienes con subasta 212   442.07   100.22
+2020–2026 Enajenación de bienes con sobre cerrado 128 10266.95   100.51
+2020–2026       Enajenación de bienes con subasta 198   121.82   100.14
