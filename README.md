@@ -84,5 +84,30 @@ Para evaluar si el comportamiento observado en SECOP responde a las reglas de ca
   * **Cuantificar el impacto de la competencia:** La simulación evidencia que el principal motor del aumento en el precio de adjudicación es la **cantidad de postores**, no el formato de la subasta.
   * **Interpretar los hallazgos empíricos:** Al contrastar este marco teórico con los datos reales de SECOP —donde la mediana de participantes es de apenas **2 oferentes** y el recaudo mediano ronda el **100,2% – 100,8%** del precio base—, la simulación permite sustentar que los bajos márgenes sobre el precio inicial se explican por la **baja concurrencia de oferentes** (o precios base cercanos al valor comercial) y no por una ineficiencia propia del sobre cerrado frente a la subasta.
 
-### 4. Consolidación de Resultados (`08_resumen.py`)
+ ### 4. Consolidación de Resultados (`08_resumen.py`)
 * Se generó la tabla resumen comparativa entre la **muestra histórica completa** ($n = 350$) y el **periodo propuesto 2020–2026** ($n = 326$), confirmando que el recaudo relativo mediano se mantiene prácticamente invariante entre modalidades y periodos (**100,82%** vs. **100,22%** en la muestra histórica; **100,51%** vs. **100,14%** en 2020–2026), mientras que la diferencia en las medias responde a la asimetría de la cola derecha en sobre cerrado.
+ 
+ ## Organización
+
+```text
+├── README.md
+├── requirements.txt
+├── ejecutar_M2.py
+├── datos/           # CSV históricos y diccionario
+├── scripts/         # descarga, diagnóstico, simulación y validación
+├── figuras/         # gráfica teórica reproducible
+├── resultados/      # tablas y registro de ejecución
+└── documentos/      # resumen ejecutivo y ruta de trabajo
+```
+
+## Referencias y transparencia académica
+
+- Colombia Compra Eficiente. SECOP II – Procesos de Contratación. [Datos abiertos](https://www.datos.gov.co/d/p6dx-8zbt).
+- Decreto 1082 de 2015, sección de enajenación de bienes del Estado; verificar reglas aplicables a cada procedimiento.
+- Jehle, G. A. y Reny, P. J. (2011). *Advanced Microeconomic Theory* (3.ª ed.). Pearson.
+- Hernández Lasso, H. Material docente de Microeconomía II, semana 14 (2026-II): `01_subastas.py` y `03_secop_subasta_inversa.py`. Consultar en el repositorio del curso. No se redistribuyen aquí los scripts originales del profesor sin autorización.
+
+El proyecto utiliza ChatGPT como apoyo para programación, diagnóstico y documentación. Los integrantes deben revisar y comprender cada procedimiento. Los scripts 05 y 06 reconstruyen el trabajo exploratorio de la jornada; 07 y 08 se añadieron para esta versión reproducible. La gráfica teórica no constituye evidencia empírica.
+
+**Integrantes:** completar los tres nombres antes de compartir con el docente.  
+**Versión:** 0.1 — avance preliminar, 7 de diciembre de 2026.
