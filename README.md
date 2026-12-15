@@ -69,6 +69,7 @@ El análisis estadístico se ejecutó en cuatro etapas secuenciales para validar
 Se concluye que para el conjunto de datos a mediana es el indicador más estable para describir el comportamiento típico de los procesos.
 * **Delimitación temporal (2020–2026) y categorías comunes:** Se evaluó el subperiodo **2020–2026** ($n = 326$: 128 en *sobre cerrado* y 198 en *subasta*) y se identificaron las **26 categorías UNSPSC** presentes simultáneamente en ambas modalidades (que agrupan **255** procesos) para asegurar comparabilidad homogénea.
 
+Cabe aclarar que las distintas etapas del embudo cumplen roles analíticos específicos y no se emplea una única muestra para todo el estudio. Se utiliza la base amplia del periodo (N = 326) para diagnosticar el nivel general de competencia en la plataforma (Sección 4, Figura 1); la muestra depurada principal (N = 79) para estimar las diferencias entre mecanismos bajo condiciones comparables (Figura 2); y los cortes intermedios o alternativos (N = 180 y N = 110) como pruebas de sensibilidad para verificar que los hallazgos no dependan arbitrariamente de los filtros aplicados (Sección 5).
 
 ### 3. Simulación Teórica de Subastas (`07_simulacion_teorica.py`)
 
