@@ -1,3 +1,37 @@
+﻿# M2 - Equivalencia de ingresos en mecanismos de enajenacion de bienes del Estado colombiano
+
+## Version definitiva - Diciembre de 2026
+
+Microeconomia II - Universidad Nacional de Colombia.
+
+La investigacion compara la subasta ascendente y el sobre cerrado utilizando datos del SECOP II para el periodo 2020-2026.
+
+### Version actual del proyecto
+
+La carpeta [M2_portable](./M2_portable) contiene:
+
+- Tres bases de datos consolidadas.
+- Muestra principal de 79 observaciones.
+- Analisis descriptivo y contraste estadistico.
+- Simulaciones de mecanismos de subasta.
+- Cuatro figuras de resultados.
+- Instrucciones de reproduccion y dependencias.
+
+### Reproduccion
+
+Consultar:
+
+- [README del proyecto](./M2_portable/README.md)
+- [Instrucciones de ejecucion](./M2_portable/LEAME.txt)
+
+### Version preliminar
+
+Se conserva la carpeta anterior y su documentacion como registro del desarrollo de la investigacion.
+
+---
+
+## Documentacion de la version preliminar
+
 # Equivalencia de ingresos en la enajenación de bienes del Estado colombiano
 
 **Proyecto M2 · Microeconomía II · Universidad Nacional de Colombia · 2026-II**  
@@ -107,3 +141,4 @@ Para evaluar si el comportamiento observado en SECOP responde a las reglas de ca
 - Decreto 1082 de 2015, sección de enajenación de bienes del Estado; verificar reglas aplicables a cada procedimiento.
 - Jehle, G. A. y Reny, P. J. (2011). *Advanced Microeconomic Theory* (3.ª ed.). Pearson.
 - Hernández Lasso, H. Material docente de Microeconomía II, semana 14 (2026-II): `01_subastas.py` y `03_secop_subasta_inversa.py`.
+
