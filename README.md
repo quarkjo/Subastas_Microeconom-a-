@@ -105,9 +105,4 @@ Para evaluar si el comportamiento observado en SECOP responde a las reglas de ca
 - Colombia Compra Eficiente. SECOP II – Procesos de Contratación. [Datos abiertos](https://www.datos.gov.co/d/p6dx-8zbt).
 - Decreto 1082 de 2015, sección de enajenación de bienes del Estado; verificar reglas aplicables a cada procedimiento.
 - Jehle, G. A. y Reny, P. J. (2011). *Advanced Microeconomic Theory* (3.ª ed.). Pearson.
-- Hernández Lasso, H. Material docente de Microeconomía II, semana 14 (2026-II): `01_subastas.py` y `03_secop_subasta_inversa.py`. Consultar en el repositorio del curso. No se redistribuyen aquí los scripts originales del profesor sin autorización.
-
-El proyecto utiliza ChatGPT como apoyo para programación, diagnóstico y documentación. Los integrantes deben revisar y comprender cada procedimiento. Los scripts 05 y 06 reconstruyen el trabajo exploratorio de la jornada; 07 y 08 se añadieron para esta versión reproducible. La gráfica teórica no constituye evidencia empírica.
-
-**Integrantes:** completar los tres nombres antes de compartir con el docente.  
-**Versión:** 0.1 — avance preliminar, 7 de diciembre de 2026.
+- Hernández Lasso, H. Material docente de Microeconomía II, semana 14 (2026-II): `01_subastas.py` y `03_secop_subasta_inversa.py`.
