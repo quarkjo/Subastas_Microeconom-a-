@@ -1,0 +1,248 @@
+[
+  {
+    "accion": "copia",
+    "origen": "datos\\M2_secop_limpio.csv",
+    "destino": "historico_M2\\datos\\M2_secop_limpio.csv",
+    "sha256": "e0307ae1eaefd6dbf70240bd95a3897a9ba0ec42463676e96bf7ef20e74df87b"
+  },
+  {
+    "accion": "copia",
+    "origen": "datos\\M2_base_analisis_v12.csv",
+    "destino": "historico_M2\\datos\\M2_base_analisis_v12.csv",
+    "sha256": "88c9ccee0dba5dc15ef348f84a357149b0411bde56c873318ea969e53535405e"
+  },
+  {
+    "accion": "copia",
+    "origen": "datos\\M2_bitacora_integrada_v12.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_integrada_v12.csv",
+    "sha256": "2efe6770d2d02a794f8bb220efafee50bcf3957fe91df4b426a560a97cdf7c82"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_secop_original.csv",
+    "destino": "historico_M2\\datos\\M2_secop_original.csv",
+    "sha256": "e19f32997bf97b0c4d46b4d95224abe224f634bc408cbba4be3d38edaef57744"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_contratos_agrupados.csv",
+    "destino": "historico_M2\\datos\\M2_contratos_agrupados.csv",
+    "sha256": "ec33864db08763e85149f9ec0cfe96bb0d04cd92f28cf6844451b1f0a97fb82c"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_contratos_electronicos.csv",
+    "destino": "historico_M2\\datos\\M2_contratos_electronicos.csv",
+    "sha256": "594bf450a3b605d21c49f35415375b39dd06257d764402e9d75f05454c2bccb5"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_muestra_integrada.csv",
+    "destino": "historico_M2\\datos\\M2_muestra_integrada.csv",
+    "sha256": "54fe5ebd4ca0f34f4daa65cabf6d71e87f8a871d1c8e4a28a7a9762d6fa69d40"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_integrada_v4.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_integrada_v4.csv",
+    "sha256": "94e34b4a180f442c5668e5fd9ef1733768f496d3a9af02022569a72cf69cb8b0"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_integrada_v5.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_integrada_v5.csv",
+    "sha256": "946857889f2b6a6eba3e2bb47b58056a832264b7ddb7efb2226d1930031fbdd2"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_integrada_v6.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_integrada_v6.csv",
+    "sha256": "21ee517a268d9a118022ec49a3aea5f1d584b7b53976b88064c90c22172091c0"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_integrada_v7.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_integrada_v7.csv",
+    "sha256": "0b0e880fe9a761ee4de2d670165e178d25ef5a1092edb5edd47b5b055e707276"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_integrada_v8.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_integrada_v8.csv",
+    "sha256": "67224084c5d1bf7f1738d000b59e764fb22ca8a42d7d4ed71a7cb95ca83815e5"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_integrada_v9.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_integrada_v9.csv",
+    "sha256": "675e59c0a90c44b6e75cd3026f3b6763e7b48f083496fce00968a525fa0d908f"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_integrada_v10.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_integrada_v10.csv",
+    "sha256": "ac32865adda95727a19c40e5ab2672be39da608ab119cd3d3c517229ba3ff411"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_integrada_v11.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_integrada_v11.csv",
+    "sha256": "13b150535e9da19cab6f98109a4d2cb03cdf423898e36aa09eade46cd1acf402"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_revision_documental.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_revision_documental.csv",
+    "sha256": "4c3e0108f4c35f80bb913224dd93f6a0162b6614ff29a44d9f1ab8b70025a5d1"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_revision_documental_v2.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_revision_documental_v2.csv",
+    "sha256": "4374d4c0f65983c48942803bc82eaf320283be08bd131a0e88e31ed7446e8fde"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_bitacora_revision_documental_v3.csv",
+    "destino": "historico_M2\\datos\\M2_bitacora_revision_documental_v3.csv",
+    "sha256": "9484829796258d5d695f9b38d60a9d20ad1061ffafb2f611f9bf3ab41eafa3b9"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_documentos_revision.csv",
+    "destino": "historico_M2\\datos\\M2_documentos_revision.csv",
+    "sha256": "27bf3166467e11388073f2c6917d318134649b93040f63385c0e7cb28f2b2c89"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_muestra_ampliada.csv",
+    "destino": "historico_M2\\datos\\M2_muestra_ampliada.csv",
+    "sha256": "5bdf9a9ff335058ec6318aa9affae7733867a5e998a1ed798084f5ae5607de67"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_muestra_competitiva.csv",
+    "destino": "historico_M2\\datos\\M2_muestra_competitiva.csv",
+    "sha256": "b00113bf6acb5e2d2b93006068bda192f7527433411cb5d88abedb1267dde904"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_muestra_conservadora.csv",
+    "destino": "historico_M2\\datos\\M2_muestra_conservadora.csv",
+    "sha256": "084bea5c8a5ce31a64b099156e17e0e6323bb6c342abc2f254ee28aeaa3e2c55"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_muestra_estricta_texto.csv",
+    "destino": "historico_M2\\datos\\M2_muestra_estricta_texto.csv",
+    "sha256": "91a9ed9f15c7575e642e5f23eb99cef6813ad249f16936f495f980e871349a17"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_muestra_provisional_85.csv",
+    "destino": "historico_M2\\datos\\M2_muestra_provisional_85.csv",
+    "sha256": "9610203a75db0f0cda6956c1df82b0efcd72d4c2ff969736787a7f0a7c0dabb5"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_portafolios.csv",
+    "destino": "historico_M2\\datos\\M2_portafolios.csv",
+    "sha256": "de2df5e60293bf20c2f43983d2788165746474048544b0ea4faf7bb16942a618"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_revision_ampliada.csv",
+    "destino": "historico_M2\\datos\\M2_revision_ampliada.csv",
+    "sha256": "834d9bae182596c1303cf1c5c212fde0e81cbbcf69c0876d42d2732075866bdf"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "datos\\M2_revision_chatarra.csv",
+    "destino": "historico_M2\\datos\\M2_revision_chatarra.csv",
+    "sha256": "4249531117fbaa2fbf637a8d36794a509fb4e459fd182bf9b73c364ccba2a2fe"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\05_verificar_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\05_verificar_M2.py",
+    "sha256": "daba6982635208f191fa377fb487b62a591f43cf0596785e76d66937a81b105f"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\06_diagnostico_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\06_diagnostico_M2.py",
+    "sha256": "725f500dee6951a08d53d4259a848a8d4d619ac773e80bc67aa00b2d810dcc6a"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\07_competencia_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\07_competencia_M2.py",
+    "sha256": "32523b12cee7cfd2397d3b9c5bbcadc5c8e45590fa2c3d12eb166dcd6ebd749e"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\08_limpieza_unidades_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\08_limpieza_unidades_M2.py",
+    "sha256": "cb0a90b9e0deb0ab6bf0d18c10fa606f927f6ccd4b6830e084566650edda38e0"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\09_depurar_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\09_depurar_M2.py",
+    "sha256": "9d871f1571c2f84752b0efb14d0d238d18e9cdf687069052af6a7caaaee4c132"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\10_clasificar_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\10_clasificar_M2.py",
+    "sha256": "c194802674c185b3b7546dee1189ff7d714d52762591044fbf76da07aa6ba614"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\11_revision_documental_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\11_revision_documental_M2.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\12_descargar_documentos_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\12_descargar_documentos_M2.py",
+    "sha256": "8b56c49e68ec20c7775a287d6a0eade5da5e681630ef487d5ab8b48f7bb9fd88"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\13_actualizar_bitacora_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\13_actualizar_bitacora_M2.py",
+    "sha256": "e3af7f0dba92831b0142418e71184d0ded83ed49ad8c995896a45a4ecbbe8e11"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\14_revisar_fichas_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\14_revisar_fichas_M2.py",
+    "sha256": "b0331838f12e4e3df859fa079d80a53b4b4fac108d93c9f530d3dbe3e2eb8e30"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\15_revisar_adjudicaciones_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\15_revisar_adjudicaciones_M2.py",
+    "sha256": "432b252d9f765b67d76cd8e6789a82428cfcb1fe764d3f2bebc08ae17dcec2c5"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\16_revisar_subastas_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\16_revisar_subastas_M2.py",
+    "sha256": "41a5cc855ea5d1588c5935a6cfdaf86497ada042c7ac5863119a398ab35a6cfb"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\17_revisar_expedientes_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\17_revisar_expedientes_M2.py",
+    "sha256": "fed18cc7d05ec2a7861e7a9f10476d5e69199cb4b1e96b15256e33836b0cd457"
+  },
+  {
+    "accion": "movimiento",
+    "origen": "semana14_mecanismos\\18_consolidar_M2.py",
+    "destino": "historico_M2\\semana14_mecanismos\\18_consolidar_M2.py",
+    "sha256": "15ca19eaad6118c6e9d7a2e2e07bef1b2b016a606124a30b3517906ec065e0e4"
+  }
+]

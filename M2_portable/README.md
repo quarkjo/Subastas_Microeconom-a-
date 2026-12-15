@@ -182,3 +182,34 @@ Además de los problemas de unidades y selección, las comparaciones enfrentan c
 Las contribuciones y usos de IA se declaran individualmente en el documento académico, con respaldo ampliado en `declaraciones_IA/` cuando corresponda. Revisar condiciones de uso de la fuente y posibles datos personales de los expedientes antes de difundir públicamente el respaldo documental.
 
 *Revisión técnica propuesta sobre el README del equipo. Antes de la entrega, validar con los tres autores los datos históricos, la versión final de las referencias, las declaraciones y el resultado de la prueba externa.*
+
+## Trazabilidad y transparencia de la investigacion
+
+### Historico de investigacion
+
+La carpeta historico_M2 conserva 48 archivos correspondientes al proceso de depuracion, revision documental y construccion de las bases de datos.
+
+Incluye scripts anteriores, bases intermedias y registros de reconstruccion.
+
+El script 11 original se encuentra vacio. Las versiones v5 y v6 fueron reconstruidas posteriormente utilizando los archivos conservados.
+
+Por tanto, el historico documenta el desarrollo de la investigacion, pero no constituye una cadena de reproduccion automatica completa desde los datos originales.
+
+### Evidencia documental
+
+La carpeta evidencia_documental_M2 contiene el indice de los documentos consultados durante la revision de los procedimientos del SECOP II.
+
+Los PDF completos se conservan en el proyecto local.
+
+### Declaraciones de uso de inteligencia artificial
+
+La carpeta declaraciones_IA contiene las declaraciones individuales sobre las contribuciones academicas y el uso de herramientas de IA.
+
+Las declaraciones de los demas integrantes se incorporaran cuando esten disponibles y autorizadas.
+
+### Reproduccion de resultados
+
+La ruta oficial de reproduccion continua siendo la ejecucion de los scripts 19, 20, 21 y 22 sobre las bases consolidadas.
+
+La incorporacion del historico no modifica la muestra principal de 79 observaciones ni los resultados de la investigacion.
+
