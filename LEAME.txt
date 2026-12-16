@@ -1,0 +1,70 @@
+﻿PROYECTO M2 - MICROECONOMIA II
+Universidad Nacional de Colombia
+Entrega final - 16 de diciembre de 2026
+
+OBJETIVO
+Reproducir los resultados empiricos y las simulaciones
+sobre equivalencia de ingresos en los mecanismos de
+enajenacion de bienes del Estado colombiano.
+
+1. Descargar y descomprimir el repositorio.
+
+2. Abrir la carpeta principal en Positron o en una
+   terminal con Python instalado.
+
+3. Instalar las dependencias:
+
+   python -m pip install -r requirements.txt
+
+4. Ejecutar el proyecto:
+
+   python ejecutar_M2.py
+
+ORDEN AUTOMATICO DE EJECUCION
+
+19_analisis_descriptivo_M2.py
+20_contraste_estadistico_M2.py
+21_simulacion_subastas_M2.py
+22_graficas_M2.py
+
+RESULTADOS
+
+Las estadisticas y los contrastes aparecen en la terminal.
+Las simulaciones se guardan en resultados_M2/.
+Las cuatro graficas se guardan en figuras/M2/.
+
+01_competencia.png
+02_modalidades_bienes.png
+03_sensibilidad.png
+04_simulaciones.png
+
+RESULTADOS DE REFERENCIA
+
+Muestra principal: 79 observaciones.
+Bitacora integrada: 180 observaciones.
+Mediana sobre cerrado: 111.56.
+Mediana subasta: 112.15.
+Diferencia de medianas: -0.5938.
+Valor p general: 0.8264.
+
+REPRODUCIBILIDAD
+
+Los cuatro scripts fueron ejecutados en Windows y Colab.
+El ejecutor automatico fue validado en Windows mediante
+una instalacion limpia de las dependencias.
+
+Las advertencias FigureCanvasAgg son normales durante
+la ejecucion automatica sin ventanas interactivas.
+
+La reproduccion utiliza las bases consolidadas incluidas
+en datos/. No requiere descargar nuevamente SECOP II.
+
+La carpeta historico_M2/ conserva etapas anteriores
+de la investigacion para fines de trazabilidad.
+No es necesario ejecutar sus scripts.
+
+Las declaraciones de contribuciones y uso de IA se
+incluyen en el documento academico de entrega.
+
+Consultar README.md para informacion metodologica,
+resultados, estructura y limitaciones.
